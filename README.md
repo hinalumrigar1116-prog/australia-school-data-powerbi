@@ -12,7 +12,7 @@ Ten-year **Power BI** analytics project combining **30 annual CSV files** (2009�
 | **States / Territories** | 8 | 8 | — |
 | **School Sectors** | 3 | 3 | Government, Catholic, Independent |
 
-*\*See `PROJECT_REPORT.md` for important note on filtering `Full-time/part-time status` to avoid double-counting FTE and headcount rows in the student files.*
+*\*See `PROJECT_REPORT.pdf` for important note on filtering `Full-time/part-time status` to avoid double-counting FTE and headcount rows in the student files.*
 
 ## Repository Structure
 
@@ -25,7 +25,7 @@ Ten-year **Power BI** analytics project combining **30 annual CSV files** (2009�
 │   │   └── 2009_staff.csv ... 2018_staff.csv       # Annual staff figures (480 rows/yr)
 │   └── Students/
 │       └── 2009_students.csv ... 2018_students.csv # Annual student figures (576 rows/yr)
-├── PROJECT_REPORT.md                               # Detailed analytical project report
+├── PROJECT_REPORT.pdf                              # Detailed analytical project report
 └── README.md                                       # Project overview and usage guide
 ```
 
@@ -42,7 +42,7 @@ Ten-year **Power BI** analytics project combining **30 annual CSV files** (2009�
 1. Clone or download this repository.
 2. Open `School Data/Schools/Dashboard (School).pbix` in **Power BI Desktop**.
 3. If loading the CSV folders fresh in Power Query, use **Get Data → Folder** on each subfolder (`Schools`, `Staff`, `Students`), extract the 4-digit year from the filename, and filter `Full-time/part-time status` appropriately before summing `Students`.
-4. See `PROJECT_REPORT.md` for year-by-year trends and sector breakdowns.
+4. See `PROJECT_REPORT.pdf` for year-by-year trends and sector breakdowns.
 
 ## Tools & Technologies
 
